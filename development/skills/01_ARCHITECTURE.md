@@ -13,7 +13,7 @@ The checkout has three named product directories (`glider-api`, `glider-web`, `g
 | API | Intended backend area; implementation unknown | `glider-api/Agents.md` is empty in this snapshot |
 | Web | Intended web client area; implementation unknown | `glider-web/Agents.md` is empty in this snapshot |
 | Android | Intended Android client area; implementation unknown | `glider-android/Agents.md` is empty in this snapshot |
-| Specs | Requirements and contributor guidance | `glider-specs/business-logic-v1.0.md`, `sense-making.md`, `git-guidelines.md` |
+| Specs | Requirements and contributor guidance | `glider-specs/analysis/business-logic-v1.0.md`, `glider-specs/planning/sense-making.md`, `glider-specs/development/git-guidelines.md` |
 
 The business-logic draft names Web and Android as allowed platforms and proposes Google Sign-In, but its project identity, user needs, and most requirements remain placeholders. Treat that as a proposal, not an implemented architecture.
 

@@ -357,9 +357,9 @@ and a complete local export are different artifacts:
 | Artifact | Version change | Authoritative action | Example |
 |---|---|---|---|
 | Forward migration | Patch: `v1.0.0` -> `v1.0.1` -> `v1.0.2` | A developer adds or alters server tables, columns, indexes, or policies. Apply the additive, idempotent migration to Supabase before deploying code that depends on it. | `db-migrations/v1.0.1.sql` |
-| Full schema snapshot | Minor: `v1.0.0` -> `v1.1.0` -> `v1.2.0` | A developer exports the current complete schema from Supabase to local specs. | `db-schema/v1.0.0.sql` |
+| Full schema snapshot | Minor: `v1.0.0` -> `v1.1.0` -> `v1.2.0` | A developer exports the current complete schema from Supabase to local specs. | `design/db-schema/v1.0.0.sql` |
 
-Start the initial provisioning baseline at `db-schema/v1.0.0.sql`. After the
+Start the initial provisioning baseline at `design/db-schema/v1.0.0.sql`. After the
 baseline exists in Supabase, keep each numbered artifact immutable once applied
 or exported: add the next
 forward-migration file for server changes, and the next minor snapshot file for

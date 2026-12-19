@@ -10,8 +10,14 @@
 glider-api/       API contributor guidance only
 glider-android/   Android contributor guidance only
 glider-web/       Web contributor guidance only
-glider-specs/     business-logic-v1.0.md, sense-making.md,
-                  git-guidelines.md, skills/ (this set)
+glider-specs/
+  planning/       sense-making.md, sense-making.csv
+  analysis/       business-logic-v1.0.md, business-logic-v1.1-proposed.md
+  design/         db-design-choices.md, db-schema/
+  development/    git-guidelines.md, skills/ (this set)
+  deployment/
+  testing/
+  maintenance/
 handoff.md        instructions to create this knowledge set
 Agents.md         repository-level read instructions
 ```

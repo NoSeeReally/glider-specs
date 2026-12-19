@@ -2,7 +2,7 @@
 
 **Purpose:** Record persistence invariants and safe schema procedures.
 
-**Confidence note:** The local full snapshot `glider-specs/db-schema/v1.0.0.sql` and design choices were reviewed on 2026-11-19. They define a proposed Supabase PostgreSQL baseline; the SQL has not been applied to or verified against a live Supabase project.
+**Confidence note:** The local full snapshot `glider-specs/design/db-schema/v1.0.0.sql` and design choices were reviewed on 2026-11-19. They define a proposed Supabase PostgreSQL baseline; the SQL has not been applied to or verified against a live Supabase project.
 
 ## Proposed persistence model
 
@@ -13,7 +13,7 @@
 
 ## Versioned artifacts
 
-`db-design-choices.md` defines two tracks: forward server migrations increment the patch (`v1.0.0`, `v1.0.1`, `v1.0.2`), while complete snapshots exported from Supabase increment the minor (`v1.0.0`, `v1.1.0`, `v1.2.0`). Numbered artifacts are immutable once applied or recorded. A local snapshot is not evidence that the server has that schema.
+`glider-specs/design/db-design-choices.md` defines two tracks: forward server migrations increment the patch (`v1.0.0`, `v1.0.1`, `v1.0.2`), while complete snapshots exported from Supabase increment the minor (`v1.0.0`, `v1.1.0`, `v1.2.0`). Numbered artifacts are immutable once applied or recorded. A local snapshot is not evidence that the server has that schema.
 
 ## Open verification and policy work
 

@@ -6,7 +6,7 @@
 
 ## Lockstep inventory
 
-No verified lockstep set can yet be enumerated: there are no shared enums, error codes, route contracts, schema columns, or generated types in the checkout. In particular, Google Sign-In appears only as a draft requirement in `glider-specs/business-logic-v1.0.md`; its provider configuration and client/server contract are unknown.
+No verified lockstep set can yet be enumerated: there are no shared enums, error codes, route contracts, schema columns, or generated types in the checkout. In particular, Google Sign-In appears only as a draft requirement in `glider-specs/analysis/business-logic-v1.0.md`; its provider configuration and client/server contract are unknown.
 
 When implementation establishes a mirrored value, list every concrete path here, explain the consequence of a missed update (`Miss → ...`), and name the checks that cover it. Until then, do not claim a change is complete based on one repository alone.
 

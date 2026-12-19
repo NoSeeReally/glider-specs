@@ -6,7 +6,7 @@
 
 ## Limitations, most likely to surprise first
 
-1. **Identity and requirements are placeholders.** `business-logic-v1.0.md` contains `<Team Name>`, `<Code Name>`, placeholder user stories, and incomplete MVP feature rows. Security and product scope cannot be derived from it.
+1. **Identity and requirements are placeholders.** `glider-specs/analysis/business-logic-v1.0.md` contains `<Team Name>`, `<Code Name>`, placeholder user stories, and incomplete MVP feature rows. Security and product scope cannot be derived from it.
 2. **No implementation is present.** API, clients, persistence, validation, and runtime behavior are unknown.
 3. **No history or verification artifacts exist.** The current Git branch has no commits; there are no tests, CI, manifests, or incident records.
 4. **Templates retain `code-name` placeholders.** The Git guideline is not yet project-specific, including product prefixes.

@@ -6,7 +6,7 @@
 
 ## Verified guidance
 
-- `glider-specs/git-guidelines.md` requires imperative, sentence-case commit summaries of at most 50 characters, with a scope and no trailing period. The scope examples still use the template name `code-name`; replace it with the approved project identity before adopting them.
+- `glider-specs/development/git-guidelines.md` requires imperative, sentence-case commit summaries of at most 50 characters, with a scope and no trailing period. The scope examples still use the template name `code-name`; replace it with the approved project identity before adopting them.
 - The same guide says not to credit an AI agent as author of commits, tags, releases, or PRs.
 - `handoff.md` asks for reasons beside rules, concrete paths, confidence labels, and preservation/credit of contributor additions in skills documents.
 
